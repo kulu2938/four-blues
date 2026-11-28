@@ -1,0 +1,449 @@
+{
+  "site": {
+    "name": "Four Blues",
+    "shortName": "Four Blues",
+    "tagline": "Wiki comunitaria hecha por fans",
+    "description": "Zarpa a través de Four Blues, un MMORPG pirata de mundo abierto inspirado en el anime en Roblox, creado por Melo Interactive. Come Frutas del Diablo, despierta el Haki, construye tu propio barco, forja armas y conquista los mares con tu tripulación.",
+    "legalNotice": "Wiki de fans no oficial. Hecha por jugadores, para jugadores."
+  },
+  "nav": {
+    "home": "Inicio",
+    "menu": "Menú",
+    "toggleTheme": "Cambiar tema",
+    "community": "Comunidad",
+    "news": "Noticias",
+    "combat": "Combate",
+    "guide": "Guías"
+  },
+  "community": {
+    "overviewTitle": "Comunidad de Four Blues",
+    "overviewDescription": "Encuentra el servidor oficial de Discord de Four Blues, la página del juego en Roblox y el tablero de Trello para mantenerte conectado con la comunidad."
+  },
+  "news": {
+    "overviewTitle": "Noticias de Four Blues",
+    "overviewDescription": "Las últimas actualizaciones y anuncios de Four Blues, incluida la fecha de lanzamiento, el inicio del Acceso Anticipado, los análisis del tráiler y las reseñas."
+  },
+  "combat": {
+    "overviewTitle": "Combate en Four Blues",
+    "overviewDescription": "Domina el combate en Four Blues con guías sobre bloqueo, combos, Frutas del Diablo, Haki y estilos de espada."
+  },
+  "guide": {
+    "overviewTitle": "Guías de Four Blues",
+    "overviewDescription": "Guías prácticas de Four Blues para principiantes y más allá, desde tus primeros pasos en el juego hasta la cocina y otros sistemas básicos."
+  },
+  "home": {
+    "meta": {
+      "title": "Four Blues Wiki: Frutas del Diablo, Haki, Navegación y Guías",
+      "description": "Explora el Four Blues Wiki para Roblox: Frutas del Diablo, dominio del Haki, construcción de barcos, estilos de lucha, jefes y códigos activos del RPG pirata de Melo Interactive."
+    },
+    "hero": {
+      "eyebrow": "Wiki comunitaria hecha por fans",
+      "title": "Four Blues Wiki",
+      "description": "Zarpa a través de Four Blues, un MMORPG pirata de mundo abierto inspirado en el anime en Roblox, creado por Melo Interactive. Come Frutas del Diablo, despierta el Haki, construye tu propio barco, forja armas y conquista los mares con tu tripulación.",
+      "stats": [
+        "Acceso Anticipado nov. 2026",
+        "Actualizado nov. 2026",
+        "Más de 34 000 miembros en Discord",
+        "9 sistemas principales",
+        "125 Robux el Acceso Anticipado"
+      ],
+      "primaryCta": "Empezar la guía para principiantes",
+      "secondaryCta": "Explorar las Frutas del Diablo",
+      "tertiaryCta": "Ver los códigos activos",
+      "videoLabel": "Material oficial"
+    },
+    "updates": {
+      "title": "Últimas actualizaciones",
+      "browse": "Ver todas las guías",
+      "viewAll": "Ver todo"
+    },
+    "start": {
+      "eyebrow": "Empieza aquí",
+      "title": "Tu aventura en Four Blues",
+      "cards": [
+        {
+          "number": "1",
+          "title": "Guía para principiantes",
+          "description": "Todo lo que necesitas para empezar con fuerza en Four Blues: acceso al Acceso Anticipado, fundamentos del combate, tus primeras misiones y el progreso inicial."
+        },
+        {
+          "number": "2",
+          "title": "Frutas del Diablo y Haki",
+          "description": "Domina los sistemas de poder que los jugadores buscan primero: habilidades de las Frutas del Diablo, sinergias con los estilos de lucha y cómo desbloquear el Haki para PvP y peleas contra jefes."
+        },
+        {
+          "number": "3",
+          "title": "Construcción de barcos y navegación",
+          "description": "Aprende a construir y mejorar tu barco, navegar entre islas, sobrevivir a batallas navales y derrotar a enormes monstruos marinos."
+        },
+        {
+          "number": "4",
+          "title": "Forja, cocina y tripulación",
+          "description": "Forja armas, cocina suministros y reúne una tripulación para enfrentarte a islas más duras, jefes y barcos rivales a través de los Four Blues."
+        }
+      ]
+    },
+    "popular": {
+      "eyebrow": "Páginas populares",
+      "title": "Tendencias ahora",
+      "quickLinks": [
+        "Guía para principiantes",
+        "Frutas del Diablo",
+        "Haki",
+        "Combate"
+      ],
+      "cards": [
+        {
+          "badge": "Principiantes",
+          "title": "Guía para principiantes",
+          "description": "Todo lo necesario para un buen comienzo: acceso al Acceso Anticipado, controles, primeras misiones y progreso inicial.",
+          "href": "/guide/four-blues-beginner-guide"
+        },
+        {
+          "badge": "Popular",
+          "title": "Frutas del Diablo",
+          "description": "Cómo aparecen las Frutas del Diablo, qué hacen y cómo construir tu personaje alrededor de ellas para PvE y PvP.",
+          "href": "/combat/four-blues-devil-fruits"
+        },
+        {
+          "badge": "Popular",
+          "title": "Haki",
+          "description": "Cómo desbloquear el Haki y entrenarlo para contrarrestar a usuarios de Frutas del Diablo y a jefes difíciles.",
+          "href": "/combat/four-blues-haki"
+        },
+        {
+          "badge": "Actualizado",
+          "title": "Guía de combate",
+          "description": "Cadenas de M1, bloqueo, distancia y combos explicados paso a paso.",
+          "href": "/combat/four-blues-combat"
+        },
+        {
+          "badge": "Nuevo",
+          "title": "Estilo de espada",
+          "description": "Movimientos del estilo de espada, tiempos y cómo encajarlos en tus combos.",
+          "href": "/combat/four-blues-sword-style"
+        },
+        {
+          "badge": "Nuevo",
+          "title": "Guía de cocina",
+          "description": "Preparación de la cocina, recetas y suministros antes de zarpar.",
+          "href": "/guide/four-blues-cooking"
+        },
+        {
+          "badge": "Nuevo",
+          "title": "Fecha de lanzamiento",
+          "description": "Fechas del Acceso Anticipado, precio y qué se espera del lanzamiento completo.",
+          "href": "/news/four-blues-release-date"
+        },
+        {
+          "badge": "Actualizado",
+          "title": "Acceso Anticipado",
+          "description": "Qué incluye el Acceso Anticipado, cómo entrar y qué esperar el primer día.",
+          "href": "/news/four-blues-early-access"
+        },
+        {
+          "badge": "Popular",
+          "title": "Discord oficial",
+          "description": "Dónde encontrar anuncios, códigos, tripulaciones y eventos de la comunidad.",
+          "href": "/community/four-blues-discord"
+        }
+      ]
+    },
+    "aboutGame": {
+      "title": "¿Qué es Four Blues?",
+      "paragraphs": [
+        "Four Blues es un MMORPG pirata de mundo abierto inspirado en el anime en Roblox, creado por Melo Interactive. Elige entre cinco razas jugables (Human, Fishman, Skypiean, Mink y Lunarian), cada una con su propia tasa de aparición, pasivas y movimientos de combate. Come Frutas del Diablo, entrena el Haki, forja armas y construye tu propio barco mientras navegas entre islas.",
+        "Ya sea que estés usando tus primeros giros de raza gratuitos, cazando una Fruta del Diablo rara por mar abierto o equipando un barco en el astillero, nuestra wiki cubre todos los sistemas con guías detalladas, tier lists y tutoriales paso a paso."
+      ],
+      "stats": [
+        {
+          "label": "Desarrollador",
+          "value": "Melo Interactive"
+        },
+        {
+          "label": "Plataforma",
+          "value": "Roblox"
+        },
+        {
+          "label": "Género",
+          "value": "Open-World Pirate RPG"
+        },
+        {
+          "label": "Lanzamiento",
+          "value": "Early Access Nov 2026"
+        },
+        {
+          "label": "Razas jugables",
+          "value": "5"
+        },
+        {
+          "label": "Sistemas principales",
+          "value": "9"
+        },
+        {
+          "label": "Miembros de Discord",
+          "value": "34,000+"
+        }
+      ],
+      "cta": "Explorar todas las guías"
+    },
+    "explore": {
+      "title": "Navegación de los módulos de la portada de Four Blues",
+      "description": "Salta directamente a las ocho secciones de la portada y desplázate hasta el módulo que necesitas.",
+      "modules": [
+        {
+          "order": 1,
+          "name": "Códigos de Four Blues",
+          "description": "Sigue los últimos códigos de Four Blues para conseguir rerolls de raza, mejoras y recompensas del juego gratis. Como Melo Interactive acaba de lanzar el Acceso Anticipado a finales de noviembre de 2026, aún no se han publicado códigos activos. Vuelve a consultar esta página a medida que caigan nuevos códigos por hitos y actualizaciones en el servidor oficial de Discord.",
+          "href": "/codes",
+          "displayType": "code-cards",
+          "highlights": [
+            {
+              "label": "ACCESO ANTICIPADO",
+              "detail": "Aún no se han publicado códigos activos; vigila los anuncios oficiales de Discord.",
+              "badge": "Pendiente"
+            },
+            {
+              "label": "REROLLS DE RAZA",
+              "detail": "Recompensa principal esperada de los códigos, que ayuda a los jugadores a ahorrar los 150 Robux que cuesta cada giro de reroll.",
+              "badge": "Próximamente"
+            },
+            {
+              "label": "RECOMPENSAS DEL GRUPO",
+              "detail": "Únete a la comunidad oficial de Four Blues en Roblox para seguir siendo elegible para ventajas de miembro y sorteos de actualizaciones.",
+              "badge": "Activo"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "name": "Tier list de razas de Four Blues",
+          "description": "Compara todas las razas jugables de Four Blues clasificadas por pasivas de combate, movilidad y rareza al obtenerlas. Las razas se asignan al crear el personaje y se pueden cambiar con rerolls de raza por 150 Robux por giro. Usa esta tier list para decidir si conservas tu resultado inicial o pruebas suerte para conseguir un linaje más raro.",
+          "href": "/race-tier-list",
+          "displayType": "tier-grid",
+          "highlights": [
+            {
+              "label": "S",
+              "detail": "Lunarian (0,2 %): probabilidad de quemadura, resistencia al fuego, calor máximo y daño de postura con Ember Palm, Flare Step y Backdraft."
+            },
+            {
+              "label": "A",
+              "detail": "Mink (2 %): Static Charge (variantes de día y de noche) junto con Pounce, Bound, War Cry y Storm Burst."
+            },
+            {
+              "label": "B",
+              "detail": "Fishman (15 %) y Skypiean (15 %): Fishman destaca en combate acuático con Swift Fins y Tideborne Recovery, mientras que Skypiean ofrece movilidad aérea con Featherfall y Sky Dash."
+            },
+            {
+              "label": "C",
+              "detail": "Human (67,8 %): raza ideal para empezar con las pasivas Fortune's Favor y Quick Study, además de Pocket Sand y Boomerang."
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "name": "Guía para principiantes de Four Blues",
+          "description": "Empieza con buen pie en el RPG pirata de mundo abierto de Melo Interactive en Roblox. Esta guía paso a paso cubre la creación del personaje, los controles básicos, las primeras misiones y cómo prepararte para explorar mar adentro. Sigue estos fundamentos para subir de nivel con eficiencia y sobrevivir a tus primeros encuentros navales.",
+          "href": "/guide/four-blues-beginner-guide",
+          "displayType": "step-by-step",
+          "highlights": [
+            {
+              "label": "1",
+              "detail": "Crea tu personaje y usa tus giros de raza iniciales gratuitos antes de gastar 150 Robux en rerolls adicionales."
+            },
+            {
+              "label": "2",
+              "detail": "Domina los controles básicos: muévete con W, S, A, D, encadena ataques básicos con M1, interactúa con E y activa habilidades con las teclas 1-5 de la barra rápida."
+            },
+            {
+              "label": "3",
+              "detail": "Completa las misiones iniciales de los NPCs en tu primera isla para ganar moneda, aprender el combate con combos y desbloquear tus primeras habilidades de arma."
+            },
+            {
+              "label": "4",
+              "detail": "Visita el astillero para construir y personalizar un barco y zarpa a explorar nuevas islas, cazar Frutas del Diablo y entrenar el Haki."
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "name": "Frutas del Diablo de Four Blues",
+          "description": "Las Frutas del Diablo son el sistema de poder distintivo de Four Blues y otorgan habilidades transformadoras que cambian el combate tanto en PvE como en PvP. A diferencia de muchos juegos piratas de anime, las frutas están diseñadas para ser hallazgos realmente raros por todo el mundo abierto. Aprende cómo las habilidades de las frutas interactúan con tu build y tu estilo de combate.",
+          "href": "/combat/four-blues-devil-fruits",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Apariciones raras en mundo abierto",
+              "detail": "Las Frutas del Diablo son deliberadamente escasas en los mares, por lo que cada descubrimiento supone un gran salto de poder para tu personaje."
+            },
+            {
+              "label": "Movimientos que definen tu build",
+              "detail": "Comer una Fruta del Diablo desbloquea habilidades activas únicas que se integran directamente en tu barra rápida y tus cadenas de combos."
+            },
+            {
+              "label": "Sinergia de combate",
+              "detail": "Combina las habilidades de la fruta con las pasivas de tu raza, armas y Haki para cubrir carencias de alcance, movilidad o control de masas."
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "name": "Guía de razas de Four Blues",
+          "description": "Cada jugador de Four Blues pertenece a una de cinco razas distintas, cada una con pasivas exclusivas, herramientas de movimiento y movimientos de combate. Entender las tasas de aparición y los kits de cada raza te ayuda a planificar tu build pirata a largo plazo. Revisa las cinco razas confirmadas y cómo funciona el sistema de reroll.",
+          "href": "/races",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Lunarian y Mink",
+              "detail": "Linajes ultra raros (0,2 % y 2 %) centrados en daño elemental de quemadura de gran impacto o mecánicas de carga eléctrica de día y de noche."
+            },
+            {
+              "label": "Fishman y Skypiean",
+              "detail": "Resultados de nivel medio (15 % cada uno) especializados en velocidad acuática y recuperación, o en planeo aéreo, aleteos y respuestas."
+            },
+            {
+              "label": "Human",
+              "detail": "La raza más común (67,8 %), con pasivas que favorecen el progreso como Quick Study y Fortune's Favor."
+            },
+            {
+              "label": "Mecánica de reroll",
+              "detail": "Los personajes nuevos reciben giros iniciales, mientras que los rerolls de raza adicionales cuestan 150 Robux por giro."
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "name": "Haki y combate en Four Blues",
+          "description": "El combate en Four Blues gira en torno a cadenas de combos fluidas, habilidades de arma y el dominio del Haki, desarrollados como base fundamental del juego. Dominar los tiempos y la gestión de recursos es esencial para derrotar a jefes difíciles de las islas y a tripulaciones rivales. Sigue estos pasos para afinar tu mecánica de combate.",
+          "href": "/combat/four-blues-haki",
+          "displayType": "step-by-step",
+          "highlights": [
+            {
+              "label": "1",
+              "detail": "Practica las cadenas de ataques M1 y las distancias de movimiento para abrir huecos en los enemigos antes de comprometerte con habilidades de barra rápida de enfriamiento alto."
+            },
+            {
+              "label": "2",
+              "detail": "Combina los movimientos de combate característicos de tu raza, como Flare Step, Storm Burst o Plumed Riposte, para alargar los combos."
+            },
+            {
+              "label": "3",
+              "detail": "Desbloquea y entrena el Haki a medida que avanzas por los mares para contrarrestar a usuarios de Frutas del Diablo y mejorar tu fiabilidad ofensiva y defensiva."
+            }
+          ]
+        },
+        {
+          "order": 7,
+          "name": "Barcos y navegación en Four Blues",
+          "description": "La navegación y la guerra naval son pilares centrales de la experiencia de mundo abierto de Four Blues. Los jugadores pueden construir y personalizar barcos en los astilleros, asignar roles de tripulación y trazar rutas entre islas. Prepara bien tu barco antes de aventurarte en aguas disputadas.",
+          "href": "/ships-sailing",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Personalización en el astillero",
+              "detail": "Construye y modifica tu propio barco pirata en el astillero para mejorar su durabilidad, velocidad y preparación para el mar."
+            },
+            {
+              "label": "Batallas navales",
+              "detail": "Enfréntate a barcos rivales y amenazas marinas directamente en el agua como parte del ciclo de aventura de mundo abierto."
+            },
+            {
+              "label": "Roles de tripulación y exploración",
+              "detail": "Únete a tus amigos para repartir las responsabilidades de la tripulación mientras navegas entre islas en busca de misiones y botín."
+            }
+          ]
+        },
+        {
+          "order": 8,
+          "name": "Armas de Four Blues",
+          "description": "Las armas de Four Blues dan a las builds sin fruta y a las híbridas daño, alcance y habilidades activas fiables. Cada arma tiene sus propios patrones de ataque y técnicas especiales que encajan en tu rotación de combate. Descubre cómo elegir armas y combinarlas con tu raza y tu Haki.",
+          "href": "/weapons",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Habilidades de arma únicas",
+              "detail": "Cada arma incluye movimientos y animaciones de ataque propios que amplían tus opciones de combo más allá de los golpes básicos de M1."
+            },
+            {
+              "label": "Equipamientos híbridos",
+              "detail": "Combina armas cuerpo a cuerpo o a distancia con Frutas del Diablo y Haki para mantener la presión mientras las habilidades están en enfriamiento."
+            },
+            {
+              "label": "Progresión y dominio",
+              "detail": "Desbloquea equipo más fuerte completando misiones de las islas, derrotando jefes y explorando nuevas regiones de los Four Blues."
+            }
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "description": "Respuestas rápidas a las preguntas más comunes sobre Four Blues.",
+      "items": [
+        {
+          "question": "¿Qué es Four Blues?",
+          "answer": "Four Blues es un RPG pirata de mundo abierto inspirado en el anime en Roblox, creado por Melo Interactive, cuyo Acceso Anticipado empieza a finales de noviembre de 2026 por 125 Robux. Eliges una de cinco razas, comes Frutas del Diablo, entrenas el Haki, forjas armas y construyes barcos para explorar mar abierto solo o con una tripulación."
+        },
+        {
+          "question": "¿Hay códigos de Four Blues ahora mismo?",
+          "answer": "Todavía no se han publicado códigos activos de Four Blues. Los nuevos códigos por hitos y actualizaciones aparecen en el servidor oficial de Discord, y la página de códigos de Four Blues recoge cada nueva recompensa en cuanto se activa."
+        },
+        {
+          "question": "¿Qué raza debería elegir en Four Blues?",
+          "answer": "Human (67,8 % de probabilidad) es la raza de Four Blues más apta para principiantes gracias a Fortune's Favor y Quick Study. Fishman y Skypiean (15 % cada una) se centran en la movilidad en el agua y en el aire, Mink (2 %) en el daño eléctrico y Lunarian (0,2 %) en el daño de quemadura. Los personajes nuevos reciben giros iniciales gratuitos, y los rerolls adicionales cuestan 150 Robux cada uno."
+        },
+        {
+          "question": "¿Cómo consigo una Fruta del Diablo en Four Blues?",
+          "answer": "Las Frutas del Diablo de Four Blues aparecen raramente por todo el mundo abierto, así que encontrar una es un gran salto de poder. Comer una fruta desbloquea habilidades activas únicas que van directamente a tu barra rápida y a tus cadenas de combos, junto a los movimientos de tu raza, tus armas y tu Haki."
+        },
+        {
+          "question": "¿Cómo consigo un barco en Four Blues?",
+          "answer": "Visita un astillero para construir y personalizar tu propio barco, mejorando su durabilidad, velocidad y preparación para el mar. Después puedes asignar roles de tripulación con tus amigos, navegar entre islas en busca de misiones y botín y enfrentarte a barcos rivales en batallas navales."
+        },
+        {
+          "question": "¿Cuáles son los controles básicos en Four Blues?",
+          "answer": "Muévete con W, S, A, D, encadena ataques básicos con M1, interactúa con los NPCs con E y activa las habilidades de arma, raza y Fruta del Diablo con las teclas 1-5 de la barra rápida. Combinar cadenas de M1 con esas habilidades es la base del combate de Four Blues."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "¿Listo para zarpar en Four Blues?",
+      "description": "Desde tu primera Fruta del Diablo y tu primer barco hasta las peleas contra jefes del endgame, nuestra wiki comunitaria te cubre con guías gratuitas y actualizadas sobre el Haki, las razas, las armas y los últimos códigos.",
+      "primary": "Leer la guía para principiantes",
+      "secondary": "Página oficial del juego"
+    }
+  },
+  "shared": {
+    "wikiNavigation": "Navegación de la wiki",
+    "activeCodes": "Códigos activos",
+    "updated": "Actualizado",
+    "playOnRoblox": "Jugar en Roblox",
+    "inThisSection": "En esta sección",
+    "tableOfContents": "Índice",
+    "nextSteps": "Pasos siguientes",
+    "needHelp": "¿Necesitas ayuda?",
+    "relatedReading": "Lecturas relacionadas",
+    "relatedGuides": "Guías relacionadas",
+    "readMore": "Leer más",
+    "officialMedia": "Material oficial",
+    "home": "Inicio",
+    "noGuidesAvailable": "Todavía no hay guías disponibles. ¡Vuelve pronto!",
+    "noCodesYet": "Todavía no se han publicado códigos. Los nuevos códigos se anuncian primero en el servidor oficial de Discord."
+  },
+  "footer": {
+    "aboutTitle": "Four Blues Wiki",
+    "about": "Four Blues Wiki es un centro de guías independiente creado por fans que cubre las Frutas del Diablo, el Haki, las razas, los barcos, los jefes y los conocimientos esenciales del juego, tanto para jugadores nuevos como veteranos.",
+    "quickLinks": "Enlaces rápidos",
+    "guides": "Guías",
+    "legal": "Aviso legal",
+    "copyright": "2026 Four Blues Wiki. No está afiliado a Melo Interactive ni a Roblox.",
+    "description": "RPG pirata de mundo abierto inspirado en el anime en Roblox, de Melo Interactive. Domina las Frutas del Diablo, el Haki, los barcos y las tripulaciones.",
+    "officialDiscord": "Discord oficial",
+    "officialYoutube": "YouTube oficial",
+    "officialSite": "Sitio web oficial",
+    "beginnerGuide": "Guía para principiantes",
+    "privacyPolicy": "Política de privacidad",
+    "termsOfService": "Términos del servicio",
+    "officialGamePage": "Jugar a Four Blues"
+  }
+}

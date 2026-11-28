@@ -1,0 +1,449 @@
+{
+  "site": {
+    "name": "Four Blues",
+    "shortName": "Four Blues",
+    "tagline": "Von Fans gemachtes Community-Wiki",
+    "description": "Segle durch Four Blues, ein von Anime inspiriertes Open-World-Piraten-MMORPG auf Roblox von Melo Interactive. Iss Teufelsfrüchte, erwecke Haki, baue dein eigenes Schiff, schmiede Waffen und erobere die Meere mit deiner Crew.",
+    "legalNotice": "Inoffizielles Fan-Wiki. Von Spielern, für Spieler."
+  },
+  "nav": {
+    "home": "Start",
+    "menu": "Menü",
+    "toggleTheme": "Design wechseln",
+    "community": "Community",
+    "news": "News",
+    "combat": "Kampf",
+    "guide": "Guides"
+  },
+  "community": {
+    "overviewTitle": "Four Blues Community",
+    "overviewDescription": "Finde den offiziellen Four-Blues-Discord-Server, die Roblox-Spielseite und das Trello-Board, um mit der Community verbunden zu bleiben."
+  },
+  "news": {
+    "overviewTitle": "Four Blues News",
+    "overviewDescription": "Die neuesten Four-Blues-Updates und Ankündigungen, darunter Release-Termin, Early-Access-Start, Trailer-Analysen und Bewertungen."
+  },
+  "combat": {
+    "overviewTitle": "Four Blues Kampf",
+    "overviewDescription": "Meistere den Kampf in Four Blues mit Guides zu Blocken, Combos, Teufelsfrüchten, Haki und Schwertstilen."
+  },
+  "guide": {
+    "overviewTitle": "Four Blues Guides",
+    "overviewDescription": "Praktische Four-Blues-Guides für Anfänger und Fortgeschrittene, von den ersten Schritten im Spiel bis zu Kochen und anderen Kernsystemen."
+  },
+  "home": {
+    "meta": {
+      "title": "Four Blues Wiki – Teufelsfrüchte, Haki, Segeln & Guides",
+      "description": "Entdecke das Four Blues Wiki für Roblox: Teufelsfrüchte, Haki-Meisterschaft, Schiffbau, Kampfstile, Bosse und aktive Codes für Melo Interatives Piraten-RPG."
+    },
+    "hero": {
+      "eyebrow": "Von Fans gemachtes Community-Wiki",
+      "title": "Four Blues Wiki",
+      "description": "Segle durch Four Blues, ein von Anime inspiriertes Open-World-Piraten-MMORPG auf Roblox von Melo Interactive. Iss Teufelsfrüchte, erwecke Haki, baue dein eigenes Schiff, schmiede Waffen und erobere die Meere mit deiner Crew.",
+      "stats": [
+        "Early Access Nov. 2026",
+        "Aktualisiert Nov. 2026",
+        "Über 34.000 Discord-Mitglieder",
+        "9 Kernsysteme",
+        "125 Robux für Early Access"
+      ],
+      "primaryCta": "Zum Anfängerguide",
+      "secondaryCta": "Teufelsfrüchte entdecken",
+      "tertiaryCta": "Aktive Codes ansehen",
+      "videoLabel": "Offizielle Medien"
+    },
+    "updates": {
+      "title": "Neueste Updates",
+      "browse": "Alle Guides durchsuchen",
+      "viewAll": "Alle ansehen"
+    },
+    "start": {
+      "eyebrow": "Hier starten",
+      "title": "Dein Weg durch Four Blues",
+      "cards": [
+        {
+          "number": "1",
+          "title": "Anfängerguide",
+          "description": "Alles, was du für einen starken Start in Four Blues brauchst: Early-Access-Zugang, Kampfgrundlagen, deine ersten Quests und die frühe Progression."
+        },
+        {
+          "number": "2",
+          "title": "Teufelsfrüchte & Haki",
+          "description": "Meistere die Kraftsysteme, nach denen Spieler zuerst suchen: Teufelsfrucht-Fähigkeiten, Synergien der Kampfstile und das Freischalten von Haki für PvP und Bosskämpfe."
+        },
+        {
+          "number": "3",
+          "title": "Schiffbau & Segeln",
+          "description": "Lerne, wie du dein Schiff baust und aufrüstest, zwischen Inseln navigierst, Seeschlachten überstehst und riesige Seeungeheuer besiegst."
+        },
+        {
+          "number": "4",
+          "title": "Schmieden, Kochen & Crew",
+          "description": "Schmiede Waffen, koche Vorräte und stell eine Crew zusammen, um es mit härteren Inseln, Bossen und rivalisierenden Schiffen in den Four Blues aufzunehmen."
+        }
+      ]
+    },
+    "popular": {
+      "eyebrow": "Beliebte Seiten",
+      "title": "Aktuell gefragt",
+      "quickLinks": [
+        "Anfängerguide",
+        "Teufelsfrüchte",
+        "Haki",
+        "Kampf"
+      ],
+      "cards": [
+        {
+          "badge": "Anfänger",
+          "title": "Anfängerguide",
+          "description": "Alles für einen starken Start: Early-Access-Zugang, Steuerung, erste Quests und frühe Progression.",
+          "href": "/guide/four-blues-beginner-guide"
+        },
+        {
+          "badge": "Beliebt",
+          "title": "Teufelsfrüchte",
+          "description": "Wie Teufelsfrüchte spawnen, was sie bewirken und wie du für PvE und PvP um sie herum baust.",
+          "href": "/combat/four-blues-devil-fruits"
+        },
+        {
+          "badge": "Beliebt",
+          "title": "Haki",
+          "description": "Wie du Haki freischaltest und trainierst, um Teufelsfrucht-Nutzer und harte Bosse zu kontern.",
+          "href": "/combat/four-blues-haki"
+        },
+        {
+          "badge": "Aktualisiert",
+          "title": "Kampf-Guide",
+          "description": "M1-Ketten, Blocken, Abstand und Combos – Schritt für Schritt erklärt.",
+          "href": "/combat/four-blues-combat"
+        },
+        {
+          "badge": "Neu",
+          "title": "Schwertstil",
+          "description": "Schwertstil-Moves, Timings und wie du sie in deine Combos einbaust.",
+          "href": "/combat/four-blues-sword-style"
+        },
+        {
+          "badge": "Neu",
+          "title": "Koch-Guide",
+          "description": "Küchenaufbau, Rezepte und Vorräte, die du vor dem Auslaufen brauchst.",
+          "href": "/guide/four-blues-cooking"
+        },
+        {
+          "badge": "Neu",
+          "title": "Release-Termin",
+          "description": "Early-Access-Zeitplan, Preis und was das volle Release erwarten lässt.",
+          "href": "/news/four-blues-release-date"
+        },
+        {
+          "badge": "Aktualisiert",
+          "title": "Early Access",
+          "description": "Was Early Access enthält, wie du reinkommst und was dich am ersten Tag erwartet.",
+          "href": "/news/four-blues-early-access"
+        },
+        {
+          "badge": "Beliebt",
+          "title": "Offizieller Discord",
+          "description": "Wo du Ankündigungen, Codes, Crews und Community-Events findest.",
+          "href": "/community/four-blues-discord"
+        }
+      ]
+    },
+    "aboutGame": {
+      "title": "Was ist Four Blues?",
+      "paragraphs": [
+        "Four Blues ist ein von Anime inspiriertes Open-World-Piraten-MMORPG auf Roblox von Melo Interactive. Wähle aus fünf spielbaren Rassen – Human, Fishman, Skypiean, Mink und Lunarian –, jede mit eigener Drop-Rate, Passivfähigkeiten und Kampf-Moves. Iss Teufelsfrüchte, trainiere Haki, schmiede Waffen und baue dein eigenes Schiff, während du zwischen Inseln segelst.",
+        "Ob du deine ersten kostenlosen Rassen-Spinnversuche nutzt, auf offener See nach einer seltenen Teufelsfrucht suchst oder auf der Werft ein Schiff aufrüstest: Unser Wiki deckt jedes System mit detaillierten Guides, Tier-Listen und Schritt-für-Schritt-Anleitungen ab."
+      ],
+      "stats": [
+        {
+          "label": "Entwickler",
+          "value": "Melo Interactive"
+        },
+        {
+          "label": "Plattform",
+          "value": "Roblox"
+        },
+        {
+          "label": "Genre",
+          "value": "Open-World Pirate RPG"
+        },
+        {
+          "label": "Release",
+          "value": "Early Access Nov 2026"
+        },
+        {
+          "label": "Spielbare Rassen",
+          "value": "5"
+        },
+        {
+          "label": "Kernsysteme",
+          "value": "9"
+        },
+        {
+          "label": "Discord-Mitglieder",
+          "value": "34,000+"
+        }
+      ],
+      "cta": "Alle Guides entdecken"
+    },
+    "explore": {
+      "title": "Navigation der Four-Blues-Startseitenmodule",
+      "description": "Springe direkt zu den acht Bereichen der Startseite und scrolle zu dem Modul, das du brauchst.",
+      "modules": [
+        {
+          "order": 1,
+          "name": "Four Blues Codes",
+          "description": "Verfolge die neuesten Four-Blues-Codes für kostenlose Rassen-Rerolls, Boosts und In-Game-Belohnungen. Da Melo Interactive Early Access erst Ende November 2026 gestartet hat, wurden noch keine aktiven Codes veröffentlicht. Schau regelmäßig vorbei, denn neue Meilenstein- und Update-Codes erscheinen auf dem offiziellen Discord-Server.",
+          "href": "/codes",
+          "displayType": "code-cards",
+          "highlights": [
+            {
+              "label": "EARLY ACCESS",
+              "detail": "Es wurden noch keine aktiven Codes veröffentlicht; behalte die offiziellen Discord-Ankündigungen im Auge.",
+              "badge": "Ausstehend"
+            },
+            {
+              "label": "RASSEN-REROLLS",
+              "detail": "Erwartete Haupt-Code-Belohnung, damit Spieler die 150 Robux pro Reroll-Spin sparen.",
+              "badge": "Geplant"
+            },
+            {
+              "label": "GRUPPEN-BELOHNUNGEN",
+              "detail": "Tritt der offiziellen Four-Blues-Roblox-Community bei, um für Mitglieder-Vorteile und Update-Verlosungen berechtigt zu bleiben.",
+              "badge": "Aktiv"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "name": "Four Blues Rassen-Tier-Liste",
+          "description": "Vergleiche jede spielbare Rasse in Four Blues, sortiert nach Kampf-Passivfähigkeiten, Mobilität und Seltenheit beim Rollen. Rassen werden bei der Charaktererstellung zugewiesen und lassen sich per Rassen-Reroll für 150 Robux pro Spin wechseln. Nutze diese Tier-Liste, um zu entscheiden, ob du deinen Startwert behältst oder nach einer selteneren Abstammung spinnst.",
+          "href": "/race-tier-list",
+          "displayType": "tier-grid",
+          "highlights": [
+            {
+              "label": "S",
+              "detail": "Lunarian (0,2 %): Brenn-Chance, Feuerresistenz, Max Hitze und Haltungsschaden mit Ember Palm, Flare Step und Backdraft."
+            },
+            {
+              "label": "A",
+              "detail": "Mink (2 %): Static Charge (Tag- und Nacht-Variante) kombiniert mit Pounce, Bound, War Cry und Storm Burst."
+            },
+            {
+              "label": "B",
+              "detail": "Fishman (15 %) & Skypiean (15 %): Fishman glänzt im Wasserkampf mit Swift Fins und Tideborne Recovery, Skypiean bietet Luftmobilität durch Featherfall und Sky Dash."
+            },
+            {
+              "label": "C",
+              "detail": "Human (67,8 %): Einsteigerfreundliche Rasse mit den Passivfähigkeiten Fortune's Favor und Quick Study sowie Pocket Sand und Bumerang."
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "name": "Four Blues Anfängerguide",
+          "description": "Starte schnell durch in Melo Interatives Open-World-Piraten-RPG auf Roblox. Diese Schritt-für-Schritt-Anleitung behandelt Charaktererstellung, Grundsteuerung, frühe Quests und die Vorbereitung auf die Erkundung der offenen See. Folge diesen Grundlagen, um effizient zu leveln und deine ersten Seegefechte zu überstehen.",
+          "href": "/guide/four-blues-beginner-guide",
+          "displayType": "step-by-step",
+          "highlights": [
+            {
+              "label": "1",
+              "detail": "Erstelle deinen Charakter und nutze deine kostenlosen Start-Spins, bevor du 150 Robux für zusätzliche Rerolls ausgibst."
+            },
+            {
+              "label": "2",
+              "detail": "Meistere die Grundsteuerung: Bewegen mit W, S, A, D, Basisangriffe mit M1 verketten, mit E interagieren und Skills über die Hotbar-Tasten 1–5 auslösen."
+            },
+            {
+              "label": "3",
+              "detail": "Absolviere die NPC-Quests auf deiner Startinsel, um Währung zu verdienen, Combo-Kampf zu lernen und deine ersten Waffen-Skills freizuschalten."
+            },
+            {
+              "label": "4",
+              "detail": "Besuche die Werft, um ein Schiff zu bauen und anzupassen, und segel dann los, um neue Inseln zu erkunden, Teufelsfrüchte zu jagen und Haki zu trainieren."
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "name": "Four Blues Teufelsfrüchte",
+          "description": "Teufelsfrüchte sind das markante Kraftsystem von Four Blues und verleihen transformative Fähigkeiten, die PvE- und PvP-Kampf verändern. Anders als in vielen Anime-Piratenspielen sind Früchte in der offenen Welt bewusst echte Seltenheiten. Lerne, wie Frucht-Fähigkeiten mit deinem Build und Kampfstil zusammenspielen.",
+          "href": "/combat/four-blues-devil-fruits",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Seltene Spawns in der offenen Welt",
+              "detail": "Teufelsfrüchte sind auf den Meeren bewusst knapp, was jede Entdeckung zu einem großen Kraftschub für deinen Charakter macht."
+            },
+            {
+              "label": "Build-prägende Movesets",
+              "detail": "Wer eine Teufelsfrucht isst, schaltet einzigartige aktive Skills frei, die direkt in deine Hotbar und Combo-Ketten eingebunden werden."
+            },
+            {
+              "label": "Kampf-Synergie",
+              "detail": "Kombiniere Frucht-Fähigkeiten mit Rassen-Passivfähigkeiten, Waffen und Haki, um Lücken bei Reichweite, Mobilität oder Crowd-Control zu schließen."
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "name": "Four Blues Rassen-Guide",
+          "description": "Jeder Spieler in Four Blues gehört zu einer von fünf unterschiedlichen Rassen, die jeweils exklusive Passivfähigkeiten, Bewegungs-Tools und Kampf-Moves bieten. Drop-Raten und Rassen-Kits zu verstehen hilft dir, deinen langfristigen Piraten-Build zu planen. Sieh dir alle fünf bestätigten Rassen an und wie das Reroll-System funktioniert.",
+          "href": "/races",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Lunarian & Mink",
+              "detail": "Ultra-seltene Abstammungen (0,2 % und 2 %), fokussiert auf elementaren Brennschaden mit hoher Wirkung oder Tag-/Nacht-Mechaniken mit elektrischer Ladung."
+            },
+            {
+              "label": "Fishman & Skypiean",
+              "detail": "Mittlere Rolls (je 15 %), spezialisiert auf Wasser-Tempo und Erholung oder Gleiten in der Luft, Flügelschläge und Riposten."
+            },
+            {
+              "label": "Human",
+              "detail": "Die häufigste Rasse (67,8 %) mit progressionsfreundlichen Passivfähigkeiten wie Quick Study und Fortune's Favor."
+            },
+            {
+              "label": "Reroll-Mechanik",
+              "detail": "Neue Charaktere erhalten Start-Spins, zusätzliche Rassen-Rerolls kosten 150 Robux pro Spin."
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "name": "Four Blues Haki & Kampf",
+          "description": "Der Kampf in Four Blues dreht sich um flüssige Combo-Ketten, Waffen-Skills und Haki-Meisterschaft als Grundfeste des Spiels. Timing und Ressourcenmanagement zu beherrschen ist entscheidend, um harte Inselbosse und rivalisierende Crews zu besiegen. Folge diesen Schritten, um deine Kampfmechanik zu schärfen.",
+          "href": "/combat/four-blues-haki",
+          "displayType": "step-by-step",
+          "highlights": [
+            {
+              "label": "1",
+              "detail": "Übe M1-Angriffsketten und Bewegungsabstände, um Gegner zu öffnen, bevor du Skills mit hoher Abklingzeit aus der Hotbar einsetzt."
+            },
+            {
+              "label": "2",
+              "detail": "Kombiniere die typischen Kampf-Moves deiner Rasse – etwa Flare Step, Storm Burst oder Plumed Riposte –, um Combos zu verlängern."
+            },
+            {
+              "label": "3",
+              "detail": "Schalte Haki frei und trainiere es, während du über die Meere vorankommst, um Teufelsfrucht-Nutzer zu kontern und Angriff und Verteidigung zuverlässiger zu machen."
+            }
+          ]
+        },
+        {
+          "order": 7,
+          "name": "Four Blues Schiffe & Segeln",
+          "description": "Segeln und Seeschlachten sind zentrale Säulen des Open-World-Erlebnisses in Four Blues. Spieler können auf Werften Schiffe bauen und anpassen, Crew-Rollen zuweisen und Kurse zwischen Inseln festlegen. Bereite dein Schiff richtig vor, bevor du in umkämpfte Gewässer fährst.",
+          "href": "/ships-sailing",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Anpassung auf der Werft",
+              "detail": "Baue und verändere dein eigenes Piratenschiff auf der Werft, um Haltbarkeit, Tempo und Seetüchtigkeit zu verbessern."
+            },
+            {
+              "label": "Seeschlachten",
+              "detail": "Tritt auf dem Wasser direkt gegen rivalisierende Schiffe und Bedrohungen der See an – Teil des Open-World-Spielkreislaufs."
+            },
+            {
+              "label": "Crew-Rollen & Erkundung",
+              "detail": "Schließe dich mit Freunden zusammen, um Crew-Aufgaben zu verteilen, während du für Quests und Beute zwischen Inseln segelst."
+            }
+          ]
+        },
+        {
+          "order": 8,
+          "name": "Four Blues Waffen",
+          "description": "Waffen geben in Four Blues Non-Frucht- und Hybrid-Builds zuverlässigen Schaden, Reichweite und einzigartige aktive Skills. Jede Waffe hat eigene Angriffsmuster und Spezialtechniken, die in deine Kampfrotation passen. Erfahre, wie du Waffen auswähllst und mit deiner Rasse und Haki kombinierst.",
+          "href": "/weapons",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Einzigartige Waffen-Skills",
+              "detail": "Jede Waffe bringt eigene Moves und Angriffsanimationen mit, die deine Combo-Optionen über einfache M1-Treffer hinaus erweitern."
+            },
+            {
+              "label": "Hybrid-Loadouts",
+              "detail": "Kombiniere Nah- oder Fernkampfwaffen mit Teufelsfrüchten und Haki, um Druck aufrechtzuerhalten, während Fähigkeiten abklingen."
+            },
+            {
+              "label": "Progression & Meisterschaft",
+              "detail": "Schalte stärkere Ausrüstung frei, indem du Insel-Quests abschließt, Bosse besiegst und neue Regionen in den Four Blues erkundest."
+            }
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "description": "Schnelle Antworten auf die häufigsten Fragen zu Four Blues.",
+      "items": [
+        {
+          "question": "Was ist Four Blues?",
+          "answer": "Four Blues ist ein von Anime inspiriertes Open-World-Piraten-RPG auf Roblox von Melo Interactive, das Ende November 2026 für 125 Robux in den Early Access startet. Du wählst eine von fünf Rassen, isst Teufelsfrüchte, trainierst Haki, schmiedest Waffen und baust Schiffe, um die offene See allein oder mit einer Crew zu erkunden."
+        },
+        {
+          "question": "Gibt es gerade Four-Blues-Codes?",
+          "answer": "Bisher wurden keine aktiven Four-Blues-Codes veröffentlicht. Neue Meilenstein- und Update-Codes erscheinen auf dem offiziellen Discord-Server, und die Four-Blues-Codes-Seite verfolgt jede neue Belohnung, sobald sie live geht."
+        },
+        {
+          "question": "Welche Rasse soll ich in Four Blues wählen?",
+          "answer": "Human (67,8 % Drop-Rate) ist dank Fortune's Favor und Quick Study die einsteigerfreundlichste Four-Blues-Rasse. Fishman und Skypiean (je 15 %) setzen auf Wasser- bzw. Luftmobilität, Mink (2 %) auf Elektroschaden und Lunarian (0,2 %) auf Brennschaden. Neue Charaktere erhalten kostenlose Start-Spins, zusätzliche Rerolls kosten je 150 Robux."
+        },
+        {
+          "question": "Wie bekomme ich eine Teufelsfrucht in Four Blues?",
+          "answer": "Teufelsfrüchte spawnen in Four Blues selten in der offenen Welt, sodass jeder Fund einen großen Kraftschub bedeutet. Wer eine Frucht isst, schaltet einzigartige aktive Skills frei, die direkt auf deine Hotbar und in deine Combo-Ketten kommen – zusammen mit deinen Rassen-Moves, Waffen und Haki."
+        },
+        {
+          "question": "Wie bekomme ich ein Schiff in Four Blues?",
+          "answer": "Besuche eine Werft, um dein eigenes Schiff zu bauen und anzupassen und so Haltbarkeit, Tempo und Seetüchtigkeit zu verbessern. Dann kannst du mit Freunden Crew-Rollen zuweisen, für Quests und Beute zwischen Inseln segeln und in Seeschlachten gegen rivalisierende Schiffe antreten."
+        },
+        {
+          "question": "Wie funktioniert die Grundsteuerung in Four Blues?",
+          "answer": "Bewege dich mit W, S, A, D, verbinde Basisangriffe mit M1, interagiere per E mit NPCs und löse Waffen-, Rassen- und Teufelsfrucht-Skills über die Hotbar-Tasten 1–5 aus. M1-Ketten mit diesen Skills zu kombinieren ist der Kern des Kampfs in Four Blues."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Bereit, in Four Blues in See zu stechen?",
+      "description": "Von deiner ersten Teufelsfrucht und deinem ersten Schiff bis zu Endgame-Bosskämpfen: Unser Community-Wiki versorgt dich mit kostenlosen, aktuellen Guides zu Haki, Rassen, Waffen und den neuesten Codes.",
+      "primary": "Anfängerguide lesen",
+      "secondary": "Offizielle Spielseite"
+    }
+  },
+  "shared": {
+    "wikiNavigation": "Wiki-Navigation",
+    "activeCodes": "Aktive Codes",
+    "updated": "Aktualisiert",
+    "playOnRoblox": "Auf Roblox spielen",
+    "inThisSection": "In diesem Bereich",
+    "tableOfContents": "Inhaltsverzeichnis",
+    "nextSteps": "Nächste Schritte",
+    "needHelp": "Hilfe nötig?",
+    "relatedReading": "Weiterlesen",
+    "relatedGuides": "Verwandte Guides",
+    "readMore": "Mehr lesen",
+    "officialMedia": "Offizielle Medien",
+    "home": "Start",
+    "noGuidesAvailable": "Noch keine Guides verfügbar. Schau bald wieder vorbei!",
+    "noCodesYet": "Noch keine Codes veröffentlicht. Neue Codes werden zuerst auf dem offiziellen Discord-Server angekündigt."
+  },
+  "footer": {
+    "aboutTitle": "Four Blues Wiki",
+    "about": "Das Four Blues Wiki ist ein unabhängiger, von Fans gebauter Guide-Hub zu Teufelsfrüchten, Haki, Rassen, Schiffen, Bossen und wichtigem Spielwissen für neue und erfahrene Spieler.",
+    "quickLinks": "Schnelllinks",
+    "guides": "Guides",
+    "legal": "Rechtliches",
+    "copyright": "2026 Four Blues Wiki. Nicht verbunden mit Melo Interactive oder Roblox.",
+    "description": "Von Anime inspiriertes Open-World-Piraten-RPG auf Roblox von Melo Interactive. Meistere Teufelsfrüchte, Haki, Schiffe und Crews.",
+    "officialDiscord": "Offizieller Discord",
+    "officialYoutube": "Offizielles YouTube",
+    "officialSite": "Offizielle Website",
+    "beginnerGuide": "Anfängerguide",
+    "privacyPolicy": "Datenschutz",
+    "termsOfService": "Nutzungsbedingungen",
+    "officialGamePage": "Four Blues spielen"
+  }
+}
