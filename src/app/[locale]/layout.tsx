@@ -6,6 +6,7 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { ThemeProvider } from "next-themes";
+import { Analytics } from "@/components/Analytics";
 import { JsonLd, SiteFooter, SiteHeader } from "@/components/site";
 import { routing } from "@/i18n/routing";
 
@@ -49,6 +50,9 @@ export default async function LocaleLayout({ children, params }: { children: Rea
 
   return (
     <html lang={locale} className={`${inter.variable}`} suppressHydrationWarning>
+      <head>
+        <Analytics />
+      </head>
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
         {adsenseId && (
           <Script
