@@ -1,29 +1,21 @@
-import NoScript from "next/script";
 import Script from "next/script";
 
-const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-PKM6933S";
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
 export function Analytics() {
+  if (!GA_ID) return null;
+
   return (
     <>
-      <Script
-        src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
-        strategy="beforeInteractive"
-      />
-      <Script id="gtm-init" strategy="beforeInteractive">
+      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+      <Script id="ga-init" strategy="afterInteractive">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', '${GTM_ID}');
+          gtag('config', '${GA_ID}');
         `}
       </Script>
-      <NoScript
-        id="gtm-noscript"
-        dangerouslySetInnerHTML={{
-          __html: `<iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe>`,
-        }}
-      />
     </>
   );
 }
