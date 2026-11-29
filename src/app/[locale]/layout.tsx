@@ -28,6 +28,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: "Complete Four Blues fan wiki with active codes, Devil Fruits, Haki, races, ships, bosses and progression guides.",
     openGraph: { type: "website", locale, url: siteUrl, siteName: "Four Blues Wiki", images: [{ url: image }] },
     twitter: { card: "summary_large_image", images: [image] },
+    icons: { icon: [{ url: "/favicon.ico", sizes: "any" }, { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" }, { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" }], apple: [{ url: "/apple-touch-icon.png" }] },
+    manifest: "/manifest.json",
     ...(adsenseId ? { other: { "google-adsense-account": adsenseId } } : {}),
   };
 }
